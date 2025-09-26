@@ -1,6 +1,6 @@
 # 云转 (Yún Zhuǎn) - 智能URL分流器
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/sajidcgbggrdrdr-byte/testchifan)
 
 一个简约的URL短链接服务，可将用户随机重定向到多个目标URL之一。
 
@@ -95,7 +95,7 @@ Wrangler将处理构建过程、上传资源并将您的应用部署到Cloudflar
 
 或者，您也可以通过点击下方的按钮一键部署：
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/sajidcgbggrdrdr-byte/testchifan)
 
 ## 🤝 贡献
 
